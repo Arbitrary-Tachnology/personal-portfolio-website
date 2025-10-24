@@ -1,0 +1,15 @@
+/* =====================
+GLOBAL STYLES AND RESETS
+===================== */
+
+body {
+    background-color: black;
+    color: #ff47a6;
+}
+
+a {
+    color: #ff6dc2;
+}
+h1,h2,h3 {
+    color: #da1884;
+}
